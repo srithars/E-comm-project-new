@@ -47,7 +47,13 @@
     <p>© 2025 MyShop. All Rights Reserved.</p>
   </footer>
   
+<script>
+let user = localStorage.getItem("loginUser");
 
+if (user) {
+    document.getElementById("user-display").innerText = "Welcome, " + user;
+}
+</script>
 
 
 </body>
